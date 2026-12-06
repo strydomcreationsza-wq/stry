@@ -198,6 +198,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         images: [
           { src: "/images/mockup-notebook-michael.jpg", alt: "Personalised notebook — Michael's Notebook adventure cover" },
           { src: "/images/mockup-notebook-kaylin.jpg", alt: "Personalised notebook — Kaylin se notas floral cover" },
+          { src: "/images/mockup-journal-prayer.jpg", alt: "Personalised journal — Strydom Family Prayer Journal" },
         ],
       },
       {
@@ -217,7 +218,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         blurb: "Have something specific in mind? Tell us your idea and we'll create it with you.",
         kind: "whatsapp",
         priceNote: "Price on request",
-        images: [],
+        images: [
+          { src: "/images/mockup-special-preek.jpg", alt: "Special request example — Pastoor Strydom Preek notas 2027" },
+        ],
       },
     ],
   },
