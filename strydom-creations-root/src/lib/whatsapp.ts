@@ -89,5 +89,9 @@ export function occasionOrderMessage(data: OccasionSelection): string {
 }
 
 export function generalEnquiryMessage(): string {
-  return `Hi Strydom Creations! I'd love to ask about your personalised learning books.`;
+  return `Hi Strydom Creations! I'd love to ask about your custom book creations.`;
+}
+
+export function productEnquiryMessage(productName: string): string {
+  return `Hi Strydom Creations! I'd like to find out more about your ${productName}. Please send me the prices and how to order. 😊`;
 }

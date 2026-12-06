@@ -1,7 +1,7 @@
 export const BUSINESS = {
   name: "Strydom Creations",
   legalName: "Strydom Book Creations (Pty) Ltd",
-  tagline: "Handmade learning books, written just for your child",
+  tagline: "Customised books, keepsakes and gifts — handmade just for you",
   email: process.env.BUSINESS_EMAIL || "strydomcreations.za@gmail.com",
   whatsappNumber: (process.env.WHATSAPP_NUMBER || "27655894577").replace(/\D/g, ""),
   phoneDisplay: process.env.WHATSAPP_DISPLAY || "+27 65 589 4577",
@@ -229,6 +229,33 @@ export const OCCASION_PRODUCTS = [
     price: PRICES.occasionBook,
     image: "/images/adventure-book.jpg",
     occasion: "Welcome Baby",
+  },
+  {
+    id: "valentines-day",
+    name: "Valentine's Day Keepsake Book",
+    description:
+      "A romantic little keepsake book for your person — your names, your story and your favourite memories together.",
+    price: PRICES.occasionBook,
+    image: "/images/occasion-valentines-day.jpg",
+    occasion: "Valentine's Day",
+  },
+  {
+    id: "christmas",
+    name: "Christmas Storybook",
+    description:
+      "A magical Christmas keepsake starring your family — personalised names and festive memories to read every December.",
+    price: PRICES.occasionBook,
+    image: "/images/occasion-christmas.jpg",
+    occasion: "Christmas",
+  },
+  {
+    id: "memory-book",
+    name: "Family Memory Book",
+    description:
+      "A keepsake book of your favourite family moments — personalised with names, dates and the memories you never want to forget.",
+    price: PRICES.occasionBook,
+    image: "/images/occasion-memory-book.jpg",
+    occasion: "Memory Book",
   },
 ] as const;
 

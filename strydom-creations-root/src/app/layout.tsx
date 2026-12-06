@@ -8,7 +8,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: `${BUSINESS.name} · Personalised children's learning books`,
+    default: `${BUSINESS.name} · Customised books & keepsakes`,
     template: `%s · ${BUSINESS.name}`,
   },
   description: BUSINESS.tagline,

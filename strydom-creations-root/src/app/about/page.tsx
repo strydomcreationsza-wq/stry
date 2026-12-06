@@ -5,7 +5,7 @@ import { BUSINESS } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "About",
-  description: `Meet the studio behind ${BUSINESS.name} — handmade personalised learning books for little ones.`,
+  description: `Meet the studio behind ${BUSINESS.name} — customised books and keepsakes, handmade in South Africa.`,
 };
 
 export default function AboutPage() {
@@ -24,9 +24,10 @@ export default function AboutPage() {
               practising at home.
             </p>
             <p>
-              We make personalised learning adventures for ages 1–12 and keepsake occasion books for the
-              people who love them. Each order is paid for first, then made by hand with your photos,
-              your child&apos;s name, and the language your family speaks.
+              Today we create much more than stories: personalised children&apos;s storybooks,
+              keepsake occasion and memory books, colour-in and activity books, journals, photo
+              books and even softplay sets. Each order is made by hand with your photos, your
+              names, and the language your family speaks.
             </p>
             <p>
               There is no warehouse full of identical books. When you check out, we start. Payment is

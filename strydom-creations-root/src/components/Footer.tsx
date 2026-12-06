@@ -19,13 +19,13 @@ export function Footer() {
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">Explore</p>
           <ul className="mt-3 space-y-2 text-sm text-[#5c3d36]">
             <li>
-              <Link href="/shop" className="hover:text-[#c4785a]">
-                Shop books
+              <Link href="/#products" className="hover:text-[#c4785a]">
+                Our products
               </Link>
             </li>
             <li>
               <Link href="/shop/adventure" className="hover:text-[#c4785a]">
-                Adventure books
+                Create a storybook
               </Link>
             </li>
             <li>
@@ -68,8 +68,13 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-[#ead9cd] px-4 py-4 text-center text-xs text-[#9a7f74]">
-        © {new Date().getFullYear()} {BUSINESS.name}. Handmade books for growing hearts.
+      <div className="border-t border-[#ead9cd] px-4 py-6 text-center">
+        <p className="font-display text-base font-semibold text-[#5c3d36]">
+          Thank you for your support 🤍
+        </p>
+        <p className="mt-2 text-xs text-[#9a7f74]">
+          © {new Date().getFullYear()} {BUSINESS.name}. Handmade with love in South Africa.
+        </p>
       </div>
     </footer>
   );

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CategoryCard } from "@/components/CategoryCard";
-import { BUSINESS, formatRand, PRICES } from "@/lib/config";
+import { ProductAccordion } from "@/components/ProductAccordion";
+import { BUSINESS } from "@/lib/config";
 import {
   Heart,
   Sparkles,
@@ -23,37 +23,35 @@ export default function HomePage() {
               Handmade in South Africa
             </p>
             <h1 className="mt-4 font-display text-[clamp(2.1rem,6vw,3.6rem)] font-semibold leading-[1.08] text-[#3d2c29]">
-              Books that grow with your child — written just for them
+              Custom books &amp; keepsakes, made just for you
             </h1>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-[#7a5f56] sm:text-lg">
-              {BUSINESS.name}{" "}creates personalised learning adventure books and occasion keepsakes.
-              Your child is the hero. Real photos, gentle lessons, and stories you&apos;ll read again
-              and again.
+              {BUSINESS.name}{" "}creates personalised storybooks, occasion keepsakes, journals,
+              photo books, colour-in fun and more — every piece handmade to order with your names,
+              photos and memories.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/shop/adventure"
+                href="#products"
                 className="rounded-full bg-[#c4785a] px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a]"
               >
-                Create an adventure book
+                Browse our products
               </Link>
               <Link
-                href="/shop"
+                href="/shop/adventure"
                 className="rounded-full border border-[#e0c9bb] bg-white px-6 py-3.5 text-sm font-semibold text-[#5c3d36] transition hover:bg-[#fff5ef]"
               >
-                Browse all books
+                Create a storybook
               </Link>
             </div>
             <dl className="mt-10 grid grid-cols-3 gap-3 text-center sm:max-w-md sm:text-left">
               <div className="rounded-2xl bg-white/70 p-3">
-                <dt className="text-xs text-[#9a7f74]">From</dt>
-                <dd className="font-display text-lg font-semibold text-[#3d2c29]">
-                  {formatRand(PRICES.occasionBook)}
-                </dd>
+                <dt className="text-xs text-[#9a7f74]">Product ranges</dt>
+                <dd className="font-display text-lg font-semibold text-[#3d2c29]">7</dd>
               </div>
               <div className="rounded-2xl bg-white/70 p-3">
-                <dt className="text-xs text-[#9a7f74]">Ages</dt>
-                <dd className="font-display text-lg font-semibold text-[#3d2c29]">1–12</dd>
+                <dt className="text-xs text-[#9a7f74]">Every item</dt>
+                <dd className="font-display text-lg font-semibold text-[#3d2c29]">Made to order</dd>
               </div>
               <div className="rounded-2xl bg-white/70 p-3">
                 <dt className="text-xs text-[#9a7f74]">Courier</dt>
@@ -74,51 +72,28 @@ export default function HomePage() {
               />
             </div>
             <div className="absolute -bottom-4 left-4 right-4 rounded-2xl border border-white/70 bg-white/95 p-4 shadow-lg backdrop-blur sm:left-auto sm:right-6 sm:max-w-xs">
-              <p className="text-sm font-semibold text-[#3d2c29]">Made after you pay</p>
+              <p className="text-sm font-semibold text-[#3d2c29]">Made after you order</p>
               <p className="mt-1 text-xs leading-relaxed text-[#7a5f56]">
-                Every book is crafted to order. Send photos on WhatsApp and we&apos;ll keep you updated
-                by email.
+                Every piece is crafted to order. Send photos on WhatsApp and we&apos;ll keep you
+                updated by email.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <section id="products" className="mx-auto max-w-6xl scroll-mt-24 px-4 py-14 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">
-            Choose your book
+            Die is ons produkte
           </p>
-          <h2 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29]">
-            Three ways to start — one warm studio
-          </h2>
+          <h2 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29]">Our products</h2>
           <p className="mt-3 text-[#7a5f56]">
-            Pick a learning adventure, a simple occasion gift, or watch this space for what&apos;s next.
+            Tap a category to see what&apos;s inside — then choose the one you love.
           </p>
         </div>
-
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          <CategoryCard
-            href="/shop/adventure"
-            title="Learning Adventure Books"
-            description="Step-by-step personalisation: age, theme, learning focus, language, name & companion animal."
-            image="/images/adventure-book.jpg"
-            badge={`From ${formatRand(PRICES.adventureBook)}`}
-          />
-          <CategoryCard
-            href="/shop/occasions"
-            title="Occasion Books"
-            description="Father's Day, Mother's Day, birthdays and more — simple order, personalised by hand."
-            image="/images/occasion-mothers-day.jpg"
-            badge={`From ${formatRand(PRICES.occasionBook)}`}
-          />
-          <CategoryCard
-            href="/shop"
-            title="Coming later"
-            description="A third collection is on the way later this year. Join us as we grow the nest."
-            image="/images/about-workspace.jpg"
-            comingSoon
-          />
+        <div className="mt-10">
+          <ProductAccordion />
         </div>
       </section>
 
@@ -128,17 +103,17 @@ export default function HomePage() {
             {
               icon: Sparkles,
               title: "Truly personal",
-              text: "Your child's name, photos, language and a gentle learning focus woven into one story.",
+              text: "Names, photos, language and memories woven into every piece — never mass-produced.",
             },
             {
               icon: Heart,
-              title: "Parent-first process",
+              title: "People-first process",
               text: "Clear steps, honest pricing, and WhatsApp support when you need a human — not a chatbot.",
             },
             {
               icon: Truck,
-              title: "Pay, then we make",
-              text: "Secure checkout first. PUDO, Postnet or door delivery. We handle courier updates on WhatsApp.",
+              title: "Made to order",
+              text: "You order, we create. PUDO, Postnet or door delivery anywhere in South Africa.",
             },
           ].map((item) => (
             <div key={item.title} className="rounded-3xl bg-white/80 p-6">
@@ -158,30 +133,30 @@ export default function HomePage() {
             How it works
           </p>
           <h2 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29]">
-            From order to bedtime story in 4 easy steps
+            From idea to keepsake in 4 easy steps
           </h2>
         </div>
         <ol className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
             {
               icon: ShoppingBag,
-              title: "1. Choose your book",
-              text: "Pick an adventure or occasion book and complete your details in a few minutes.",
+              title: "1. Choose your product",
+              text: "Browse the ranges above and pick the one you love.",
             },
             {
               icon: Heart,
-              title: "2. Pay by EFT",
-              text: "You'll receive an invoice with our Standard Bank details and your order number as reference.",
+              title: "2. Order your way",
+              text: "Story & occasion books use our secure online checkout (EFT). For everything else, just send us a WhatsApp.",
             },
             {
               icon: Camera,
-              title: "3. Send photos on WhatsApp",
-              text: "Once payment reflects, WhatsApp us clear photos of your little one — we'll guide you.",
+              title: "3. Share your details",
+              text: "Send names, photos and ideas on WhatsApp — we'll guide you step by step.",
             },
             {
               icon: Package,
-              title: "4. We deliver",
-              text: "Your book arrives via PUDO, Postnet or door delivery in 7–10 working days.",
+              title: "4. We make & deliver",
+              text: "Handmade to order and delivered SA-wide via PUDO, Postnet or door delivery.",
             },
           ].map((step) => (
             <li
@@ -204,10 +179,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
           <div className="mx-auto max-w-2xl text-center">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">
-              Parents love their books
+              Customers love their keepsakes
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29]">
-              Little readers, big smiles
+              Little moments, big smiles
             </h2>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -255,31 +230,31 @@ export default function HomePage() {
               Ready when you are
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold leading-tight">
-              Ready to see your child in their own story?
+              Ready to create something special?
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-white/80">
-              Start with an adventure book — choose age, theme and the little skill you&apos;re
-              working on at home. Delivered in 7–10 working days.
+              Browse our seven ranges — from personalised storybooks to softplay sets — or start
+              with our most-loved adventure book.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
-                href="/shop/adventure"
+                href="#products"
                 className="inline-flex rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#5c3d36]"
               >
-                Start creating
+                Browse our products
               </Link>
               <Link
-                href="/faq"
+                href="/shop/adventure"
                 className="inline-flex rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10"
               >
-                Read the FAQ
+                Create a storybook
               </Link>
             </div>
           </div>
           <div className="relative min-h-[240px] lg:min-h-full">
             <Image
               src="/images/brushing-teeth.jpg"
-              alt="Soft illustration from a learning storybook"
+              alt="Soft illustration from a personalised storybook"
               fill
               className="object-cover opacity-90"
               sizes="(max-width:1024px) 100vw, 50vw"

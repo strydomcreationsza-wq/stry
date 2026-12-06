@@ -7,7 +7,7 @@ import { BUSINESS } from "@/lib/config";
 
 const nav = [
   { href: "/", label: "Home" },
-  { href: "/shop", label: "Shop" },
+  { href: "/#products", label: "Products" },
   { href: "/about", label: "About" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
@@ -28,7 +28,7 @@ export function Header() {
               {BUSINESS.name}
             </span>
             <span className="hidden text-[11px] text-[#8a6f66] sm:block">
-              Personalised learning books
+              Custom book creations
             </span>
           </span>
         </Link>
