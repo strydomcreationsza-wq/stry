@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ImageIcon } from "lucide-react";
+import { ImageIcon, FileDown } from "lucide-react";
 import { ALL_PRODUCT_PAGES, getProductPage } from "@/lib/products";
 import { buildWhatsAppUrl, productEnquiryMessage } from "@/lib/whatsapp";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -46,6 +46,11 @@ export default async function CatalogueProductPage({ params }: Props) {
         {page.name}
       </h1>
       <p className="mt-3 max-w-2xl text-[#7a5f56]">{page.blurb}</p>
+      {page.priceNote && (
+        <p className="mt-4 inline-flex rounded-full bg-[#f7efe8] px-4 py-1.5 text-sm font-semibold text-[#8b5a4a]">
+          {page.priceNote}
+        </p>
+      )}
 
       {page.images.length > 0 ? (
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -123,15 +128,29 @@ export default async function CatalogueProductPage({ params }: Props) {
                   Send us a WhatsApp and we&apos;ll reply with prices, options and how to order.
                 </p>
               </div>
-              <WhatsAppButton
-                message={waMessage}
-                label="Chat to us on WhatsApp"
-                className="shrink-0"
-              />
+              <div className="flex shrink-0 flex-col items-stretch gap-3 sm:items-end">
+                <WhatsAppButton message={waMessage} label="Chat to us on WhatsApp" />
+                {page.pdfHref && (
+                  <a
+                    href={page.pdfHref}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-[#e0c9bb] bg-white px-6 py-3 text-sm font-semibold text-[#5c3d36] transition hover:bg-[#fff5ef]"
+                  >
+                    <FileDown className="h-4 w-4" />
+                    {page.pdfLabel ?? "Download catalogue (PDF)"}
+                  </a>
+                )}
+              </div>
             </>
           )}
         </div>
       </div>
+
+      <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-relaxed text-[#9a7f74]">
+        All books are made to order. Prices are starting prices and may vary according to design,
+        page count and customisation.
+      </p>
     </div>
   );
 }

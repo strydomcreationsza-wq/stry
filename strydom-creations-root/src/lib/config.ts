@@ -21,9 +21,9 @@ export const BANK = {
 };
 
 export const PRICES = {
-  adventureBook: 44900, // cents (R449.00) — A5 softcover
-  adventureBookHardcover: 75000, // cents (R750.00) — A4 hardcover
-  occasionBook: 39900, // cents (R399.00)
+  adventureBook: 35000, // cents (R350.00) — A5 softcover
+  adventureBookHardcover: 70000, // cents (R700.00) — A4 hardcover
+  occasionBook: 35000, // cents (R350.00)
   pudo: 6000, // R60
   postnetOrDoor: 11000, // R110
 };

@@ -102,9 +102,11 @@ export function ProductAccordion() {
                         <span className="block text-sm font-semibold text-[#5c3d36]">
                           {sub.name}
                         </span>
-                        <span className="mt-0.5 line-clamp-1 block text-xs text-[#9a7f74]">
-                          {sub.blurb}
-                        </span>
+                        {sub.priceNote && (
+                          <span className="mt-0.5 block text-xs font-semibold text-[#c4785a]">
+                            {sub.priceNote}
+                          </span>
+                        )}
                       </span>
                       <ArrowRight className="h-4 w-4 shrink-0 text-[#c4785a] opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100" />
                     </Link>

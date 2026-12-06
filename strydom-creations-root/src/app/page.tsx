@@ -95,6 +95,10 @@ export default function HomePage() {
         <div className="mt-10">
           <ProductAccordion />
         </div>
+        <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-relaxed text-[#9a7f74]">
+          All books are made to order. Prices are starting prices and may vary according to
+          design, page count and customisation.
+        </p>
       </section>
 
       <section className="border-y border-[#ead9cd] bg-[#f7efe8]">
