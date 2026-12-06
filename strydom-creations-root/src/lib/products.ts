@@ -195,7 +195,10 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "Everyday notebooks customised with a name, quote or design — perfect for school, work or gifts.",
         kind: "whatsapp",
         priceNote: "From R180",
-        images: [],
+        images: [
+          { src: "/images/mockup-notebook-michael.jpg", alt: "Personalised notebook — Michael's Notebook adventure cover" },
+          { src: "/images/mockup-notebook-kaylin.jpg", alt: "Personalised notebook — Kaylin se notas floral cover" },
+        ],
       },
       {
         id: "art-books",
