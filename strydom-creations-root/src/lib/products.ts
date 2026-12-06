@@ -14,6 +14,9 @@ export interface ProductPage {
   /** Optional downloadable catalogue */
   pdfHref?: string;
   pdfLabel?: string;
+  /** Optional link to a full catalogue page on the site */
+  catalogueHref?: string;
+  catalogueLabel?: string;
   /** Mockup photos. Empty = "photos coming soon" placeholders until Cindy sends mockups. */
   images: { src: string; alt: string }[];
 }
@@ -246,6 +249,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "Softplay sets for toddlers — soft, safe and so much fun. Browse the full catalogue, then message us to order or ask about availability.",
         kind: "whatsapp",
         priceNote: "From R750",
+        catalogueHref: "/softplay",
+        catalogueLabel: "View full catalogue with prices",
         pdfHref: "/files/softplay-catalogue.pdf",
         pdfLabel: "Download softplay catalogue (PDF)",
         images: [

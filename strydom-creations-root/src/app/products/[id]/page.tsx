@@ -130,6 +130,14 @@ export default async function CatalogueProductPage({ params }: Props) {
               </div>
               <div className="flex shrink-0 flex-col items-stretch gap-3 sm:items-end">
                 <WhatsAppButton message={waMessage} label="Chat to us on WhatsApp" />
+                {page.catalogueHref && (
+                  <Link
+                    href={page.catalogueHref}
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c4785a] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a]"
+                  >
+                    {page.catalogueLabel ?? "View full catalogue"}
+                  </Link>
+                )}
                 {page.pdfHref && (
                   <a
                     href={page.pdfHref}
