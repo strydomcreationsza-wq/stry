@@ -49,6 +49,11 @@ export function ProductAccordion() {
                   {index + 1}. {cat.name}
                 </span>
                 <span className="mt-0.5 block text-sm text-[#51627d]">{cat.blurb}</span>
+                {page.priceNote && (
+                  <span className="mt-1 block text-xs font-semibold text-[#1d3a6e]">
+                    {page.priceNote}
+                  </span>
+                )}
               </span>
               <ArrowRight className="h-5 w-5 shrink-0 text-[#1d3a6e] transition group-hover:translate-x-0.5" />
             </Link>
