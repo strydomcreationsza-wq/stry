@@ -255,7 +255,10 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         blurb:
           "Turn your camera roll into a coffee-table keepsake — you send the photos, we design and print the book.",
         kind: "whatsapp",
-        images: [],
+        priceNote: "From R980",
+        images: [
+          { src: "/images/mockup-photobook-micah.jpg", alt: "Baby's first year photo book — Micah, From Birth to 1 Year Old" },
+        ],
       },
     ],
   },
