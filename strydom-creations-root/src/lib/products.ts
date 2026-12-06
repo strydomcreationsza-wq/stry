@@ -50,8 +50,6 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         images: [
           { src: "/images/mockup-story-danie.jpg", alt: "Personalised storybook — Danie en die Verlore Skaapkoning" },
           { src: "/images/mockup-story-christian.jpg", alt: "Personalised storybook — Christian Brave Little Explorer" },
-          { src: "/images/safari-theme.jpg", alt: "Afrika Safari themed storybook" },
-          { src: "/images/ocean-theme.jpg", alt: "Ocean Explorer themed storybook" },
         ],
       },
       {
@@ -64,7 +62,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaLabel: "Start a memory book",
         priceNote: "From R350",
         images: [
-          { src: "/images/occasion-memory-book.jpg", alt: "Family memory keepsake book" },
+          { src: "/images/mockup-memory-lume.jpg", alt: "Family memory book — Lumé se avontuur begin" },
+          { src: "/images/mockup-memory-bianca.jpg", alt: "Personalised keepsake story — Bianca en Christal, Altyd Naby" },
         ],
       },
       {
@@ -227,14 +226,14 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     ],
   },
   {
-    id: "non-custom-stories",
-    name: "Non-Customised Stories",
+    id: "ready-made-books",
+    name: "Ready-Made Books",
     blurb: "Ready-made storybooks, ready to enjoy — no personalisation needed.",
     standalone: true,
     subs: [
       {
-        id: "non-custom-stories",
-        name: "Non-Customised Stories",
+        id: "ready-made-books",
+        name: "Ready-Made Books",
         blurb:
           "Beautiful ready-made storybooks you can order as they are — lovely gifts with no waiting on personalisation.",
         kind: "whatsapp",

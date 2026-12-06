@@ -263,7 +263,7 @@ export const OCCASION_PRODUCTS = [
     description:
       "A keepsake book of your favourite family moments — personalised with names, dates and the memories you never want to forget.",
     price: PRICES.occasionBook,
-    image: "/images/occasion-memory-book.jpg",
+    image: "/images/mockup-memory-lume.jpg",
     occasion: "Memory Book",
   },
 ] as const;

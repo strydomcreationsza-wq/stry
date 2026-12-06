@@ -21,10 +21,10 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="flex items-center gap-2">
           <Image
-            src="/images/logo.png"
-            alt="Strydom Book Creations — Learning, playing and growing together"
-            width={653}
-            height={374}
+            src="/images/logo-mark.png"
+            alt="Strydom Book Creations — star shooting out of a book"
+            width={856}
+            height={740}
             priority
             className="h-11 w-auto sm:h-14"
           />

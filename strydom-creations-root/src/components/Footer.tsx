@@ -12,13 +12,16 @@ export function Footer() {
         <div>
           <Image
             src="/images/logo.png"
-            alt="Strydom Book Creations"
-            width={653}
-            height={374}
-            className="h-12 w-auto"
+            alt="Strydom Book Creations (Pty) Ltd — Creating Stories. Preserving Memories. Inspiring Minds."
+            width={1068}
+            height={1170}
+            className="h-32 w-auto sm:h-36"
           />
-          <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#51627d]">
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-[#51627d]">
             {BUSINESS.tagline}. Made with care in {BUSINESS.location}.
+          </p>
+          <p className="mt-1 max-w-xs text-sm leading-relaxed text-[#51627d]">
+            All books available in Afrikaans and English.
           </p>
         </div>
 

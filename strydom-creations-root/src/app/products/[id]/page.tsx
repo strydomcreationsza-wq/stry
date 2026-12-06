@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ImageIcon, FileDown, Sparkles } from "lucide-react";
+import { ImageIcon, FileDown, Sparkles, Languages } from "lucide-react";
 import { ALL_PRODUCT_PAGES, getProductPage } from "@/lib/products";
 import { buildWhatsAppUrl, productEnquiryMessage } from "@/lib/whatsapp";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -50,6 +50,10 @@ export default async function CatalogueProductPage({ params }: Props) {
           {page.priceNote}
         </p>
       )}
+      <p className="mt-3 flex items-center gap-1.5 text-sm font-medium text-[#51627d]">
+        <Languages className="h-4 w-4 text-[#b07c24]" strokeWidth={1.75} />
+        Available in Afrikaans and English
+      </p>
 
       {page.images.length > 0 ? (
         <div className="mt-10 grid items-start gap-5 sm:grid-cols-2">

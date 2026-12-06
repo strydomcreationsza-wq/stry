@@ -20,7 +20,7 @@ const ICONS: Record<string, typeof BookOpen> = {
   "colour-activity": Palette,
   "special-occasion": Gift,
   "journals-notebooks": NotebookPen,
-  "non-custom-stories": BookMarked,
+  "ready-made-books": BookMarked,
   "photo-books": Camera,
   softplay: Blocks,
 };
