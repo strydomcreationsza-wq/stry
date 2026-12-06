@@ -11,10 +11,10 @@ export const BUSINESS = {
 
 export const BANK = {
   bankName: "Standard Bank",
-  accountName: "Strydom Book Creations (Pty) Ltd",
-  accountNumber: "10279619837",
-  accountType: "MyMoBiz Current Account",
-  branch: "Sandton City",
+  accountName: "Strydom Book Creations",
+  accountNumber: "10249637950",
+  accountType: "Savings Account",
+  branch: "Universal branch",
   branchCode: "051001",
   swift: "SBZAZAJJ",
   reference: "Order number (see below)",
