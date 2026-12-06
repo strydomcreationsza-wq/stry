@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ImageIcon, FileDown } from "lucide-react";
+import { ImageIcon, FileDown, Sparkles } from "lucide-react";
 import { ALL_PRODUCT_PAGES, getProductPage } from "@/lib/products";
 import { buildWhatsAppUrl, productEnquiryMessage } from "@/lib/whatsapp";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -82,6 +82,20 @@ export default async function CatalogueProductPage({ params }: Props) {
               </a>
             ),
           )}
+        </div>
+      ) : page.comingSoon ? (
+        <div className="mt-10 flex flex-col items-center gap-4 rounded-3xl border border-[#e6ddc4] bg-[#f5f0e1] px-6 py-14 text-center shadow-[0_10px_30px_rgba(18,35,61,0.05)]">
+          <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white text-[#b07c24] shadow-sm">
+            <Sparkles className="h-7 w-7" strokeWidth={1.5} />
+          </span>
+          <p className="font-display text-2xl font-semibold text-[#12233d] sm:text-3xl">
+            Coming soon
+          </p>
+          <p className="max-w-md text-sm leading-relaxed text-[#51627d]">
+            We&apos;re still putting this collection together. Want to be the first to know
+            when it launches? Send us a WhatsApp below and we&apos;ll message you the moment
+            it&apos;s ready.
+          </p>
         </div>
       ) : (
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

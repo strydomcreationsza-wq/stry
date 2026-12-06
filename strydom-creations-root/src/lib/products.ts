@@ -19,6 +19,8 @@ export interface ProductPage {
   catalogueLabel?: string;
   /** Mockup photos. Empty = "photos coming soon" placeholders until Cindy sends mockups. */
   images: { src: string; alt: string }[];
+  /** Show a single "Coming soon" panel instead of image placeholders */
+  comingSoon?: boolean;
 }
 
 export interface ProductCategory {
@@ -236,6 +238,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         blurb:
           "Beautiful ready-made storybooks you can order as they are — lovely gifts with no waiting on personalisation.",
         kind: "whatsapp",
+        comingSoon: true,
         images: [],
       },
     ],
