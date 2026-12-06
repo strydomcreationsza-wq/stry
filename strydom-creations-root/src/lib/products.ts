@@ -203,7 +203,10 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         blurb: "Sketchbooks and art journals with personalised covers for your little (or big) artist.",
         kind: "whatsapp",
         priceNote: "From R180",
-        images: [],
+        images: [
+          { src: "/images/mockup-art-emily.jpg", alt: "Personalised art book — Emily's Art Book unicorn cover" },
+          { src: "/images/mockup-art-meliah.jpg", alt: "Personalised art book — Meliah's Art Book bunny cover" },
+        ],
       },
       {
         id: "special-request",
