@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ImageIcon, FileDown } from "lucide-react";
@@ -20,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return { title: page.name, description: page.blurb };
 }
 
-const mockupClass =
-  "group relative block aspect-[4/3] overflow-hidden rounded-3xl border border-[#e6ddc4] bg-[#f4efdd] shadow-[0_10px_30px_rgba(18,35,61,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(18,35,61,0.1)]";
+const mockupCardClass =
+  "group block overflow-hidden rounded-3xl border border-[#e6ddc4] bg-white shadow-[0_10px_30px_rgba(18,35,61,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(18,35,61,0.12)]";
 
 export default async function CatalogueProductPage({ params }: Props) {
   const { id } = await params;
@@ -53,16 +52,16 @@ export default async function CatalogueProductPage({ params }: Props) {
       )}
 
       {page.images.length > 0 ? (
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid items-start gap-5 sm:grid-cols-2">
           {page.images.map((img) =>
             page.kind === "checkout" ? (
-              <Link key={img.src} href={page.ctaHref!} className={mockupClass}>
-                <Image
+              <Link key={img.src} href={page.ctaHref!} className={mockupCardClass}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src={img.src}
                   alt={img.alt}
-                  fill
-                  className="object-cover transition duration-500 group-hover:scale-[1.03]"
-                  sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
+                  loading="lazy"
+                  className="block h-auto w-full transition duration-500 group-hover:scale-[1.02]"
                 />
               </Link>
             ) : (
@@ -71,14 +70,14 @@ export default async function CatalogueProductPage({ params }: Props) {
                 href={waHref}
                 target="_blank"
                 rel="noreferrer"
-                className={mockupClass}
+                className={mockupCardClass}
               >
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
                   src={img.src}
                   alt={img.alt}
-                  fill
-                  className="object-cover transition duration-500 group-hover:scale-[1.03]"
-                  sizes="(max-width:640px) 100vw, (max-width:1024px) 50vw, 33vw"
+                  loading="lazy"
+                  className="block h-auto w-full transition duration-500 group-hover:scale-[1.02]"
                 />
               </a>
             ),

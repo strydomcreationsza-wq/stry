@@ -200,7 +200,7 @@ export const OCCASION_PRODUCTS = [
     description:
       "A heartfelt keepsake book celebrating mom — personalised with your child's name and favourite moments together.",
     price: PRICES.occasionBook,
-    image: "/images/occasion-mothers-day.jpg",
+    image: "/images/mockup-mothersday.jpg",
     occasion: "Mother's Day",
   },
   {
@@ -209,7 +209,7 @@ export const OCCASION_PRODUCTS = [
     description:
       "A warm story of adventure and love between child and dad, made just for your family.",
     price: PRICES.occasionBook,
-    image: "/images/occasion-fathers-day.jpg",
+    image: "/images/mockup-fathersday.jpg",
     occasion: "Father's Day",
   },
   {
@@ -236,7 +236,7 @@ export const OCCASION_PRODUCTS = [
     description:
       "A romantic little keepsake book for your person — your names, your story and your favourite memories together.",
     price: PRICES.occasionBook,
-    image: "/images/occasion-valentines-day.jpg",
+    image: "/images/mockup-valentines.jpg",
     occasion: "Valentine's Day",
   },
   {
@@ -245,8 +245,17 @@ export const OCCASION_PRODUCTS = [
     description:
       "A magical Christmas keepsake starring your family — personalised names and festive memories to read every December.",
     price: PRICES.occasionBook,
-    image: "/images/occasion-christmas.jpg",
+    image: "/images/mockup-christmas.jpg",
     occasion: "Christmas",
+  },
+  {
+    id: "anniversary",
+    name: "Anniversary Keepsake Book",
+    description:
+      "Celebrate your years together — a romantic keepsake book with your names, your journey and space for your favourite photos and memories.",
+    price: PRICES.occasionBook,
+    image: "/images/mockup-anniversary.jpg",
+    occasion: "Anniversary",
   },
   {
     id: "memory-book",

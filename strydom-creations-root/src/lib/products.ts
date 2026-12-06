@@ -46,10 +46,10 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaLabel: "Create a storybook",
         priceNote: "From R350 · A4 hardcover from R700",
         images: [
-          { src: "/images/adventure-book.jpg", alt: "Personalised children's adventure book" },
+          { src: "/images/mockup-story-danie.jpg", alt: "Personalised storybook — Danie en die Verlore Skaapkoning" },
+          { src: "/images/mockup-story-christian.jpg", alt: "Personalised storybook — Christian Brave Little Explorer" },
           { src: "/images/safari-theme.jpg", alt: "Afrika Safari themed storybook" },
           { src: "/images/ocean-theme.jpg", alt: "Ocean Explorer themed storybook" },
-          { src: "/images/brushing-teeth.jpg", alt: "Storybook page about brushing teeth" },
         ],
       },
       {
@@ -72,7 +72,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "Fun educational books that make learning feel like play — letters, numbers, shapes and early skills. A5 soft-cover from R200 · A4 soft-cover from R280.",
         kind: "whatsapp",
         priceNote: "From R200",
-        images: [],
+        images: [
+          { src: "/images/mockup-learning.jpg", alt: "Personalised school readiness learning book" },
+        ],
       },
     ],
   },
@@ -88,7 +90,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "Colouring books made just for your child — their name on the cover and pages themed around what they love most. A5 from R60 · A4 from R80.",
         kind: "whatsapp",
         priceNote: "From R60",
-        images: [],
+        images: [
+          { src: "/images/mockup-coloring.jpg", alt: "Personalised A4 colour-in book with your child's name on the cover" },
+        ],
       },
       {
         id: "activity-books",
@@ -97,7 +101,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "Puzzles, mazes, tracing, counting and quiet-time activities — personalised for your child's age and interests. A4 from R80.",
         kind: "whatsapp",
         priceNote: "From R80",
-        images: [],
+        images: [
+          { src: "/images/mockup-activity.jpg", alt: "Personalised activity book — maths fun, word search and colouring pages" },
+        ],
       },
       {
         id: "bulk-colouring",
@@ -106,7 +112,9 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
           "A5 colouring books in bulk — perfect for schools, party packs and events. 15-page book R20 each · 30-page book R30 each (minimum order of 20 copies).",
         kind: "whatsapp",
         priceNote: "R20–R30 each (min 20 copies)",
-        images: [],
+        images: [
+          { src: "/images/mockup-coloring.jpg", alt: "Personalised colouring book — available in bulk for schools and parties" },
+        ],
       },
     ],
   },
@@ -124,7 +132,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaHref: "/shop/occasions/mothers-day",
         ctaLabel: "Order for Mother's Day",
         priceNote: "From R350",
-        images: [{ src: "/images/occasion-mothers-day.jpg", alt: "Mother's Day storybook" }],
+        images: [{ src: "/images/mockup-mothersday.jpg", alt: "Mother's Day keepsake book — Mamma, dankie vir al jou liefde" }],
       },
       {
         id: "fathers-day",
@@ -134,7 +142,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaHref: "/shop/occasions/fathers-day",
         ctaLabel: "Order for Father's Day",
         priceNote: "From R350",
-        images: [{ src: "/images/occasion-fathers-day.jpg", alt: "Father's Day adventure book" }],
+        images: [{ src: "/images/mockup-fathersday.jpg", alt: "Father's Day keepsake book — Pappa, dankie vir al die avonture" }],
       },
       {
         id: "valentines-day",
@@ -146,7 +154,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaLabel: "Order for Valentine's Day",
         priceNote: "From R350",
         images: [
-          { src: "/images/occasion-valentines-day.jpg", alt: "Valentine's Day keepsake book" },
+          { src: "/images/mockup-valentines.jpg", alt: "Valentine's Day keepsake book — Ons Liefdesverhaal" },
         ],
       },
       {
@@ -158,17 +166,20 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
         ctaHref: "/shop/occasions/christmas",
         ctaLabel: "Order for Christmas",
         priceNote: "From R350",
-        images: [{ src: "/images/occasion-christmas.jpg", alt: "Christmas storybook" }],
+        images: [{ src: "/images/mockup-christmas.jpg", alt: "Christmas family keepsake book — Ons Kersfees as 'n Familie" }],
       },
       {
         id: "more-occasions",
         name: "More Occasions",
-        blurb: "Birthdays, welcome-baby and other milestones — browse the full occasion collection.",
+        blurb: "Anniversaries, birthdays, welcome-baby and other milestones — browse the full occasion collection.",
         kind: "checkout",
         ctaHref: "/shop/occasions",
         ctaLabel: "Browse occasion books",
         priceNote: "From R350",
-        images: [{ src: "/images/occasion-birthday.jpg", alt: "Birthday celebration book" }],
+        images: [
+          { src: "/images/mockup-anniversary.jpg", alt: "Anniversary keepsake book — To My Wife, Celebrating 30 Years of Marriage" },
+          { src: "/images/occasion-birthday.jpg", alt: "Birthday celebration book" },
+        ],
       },
     ],
   },
