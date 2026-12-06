@@ -1,7 +1,7 @@
 export const BUSINESS = {
   name: "Strydom Creations",
   legalName: "Strydom Book Creations (Pty) Ltd",
-  tagline: "Customised books, keepsakes and gifts — handmade just for you",
+  tagline: "Learning, playing and growing together",
   email: process.env.BUSINESS_EMAIL || "strydomcreations.za@gmail.com",
   whatsappNumber: (process.env.WHATSAPP_NUMBER || "27655894577").replace(/\D/g, ""),
   phoneDisplay: process.env.WHATSAPP_DISPLAY || "+27 65 589 4577",

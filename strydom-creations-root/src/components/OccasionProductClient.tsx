@@ -61,7 +61,7 @@ export function OccasionProductClient({ product }: { product: Product }) {
 
   return (
     <div className="grid gap-8 lg:grid-cols-2">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-[#f7ebe3] sm:aspect-square">
+      <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-[#f4efdd] sm:aspect-square">
         <Image
           src={product.image}
           alt={product.name}
@@ -73,34 +73,34 @@ export function OccasionProductClient({ product }: { product: Product }) {
       </div>
 
       <div>
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">
           Occasion book
         </p>
-        <h1 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29] sm:text-4xl">
+        <h1 className="mt-2 font-display text-3xl font-semibold text-[#12233d] sm:text-4xl">
           {product.name}
         </h1>
-        <p className="mt-2 text-2xl font-semibold text-[#c4785a]">{formatRand(product.price)}</p>
-        <p className="mt-4 text-base leading-relaxed text-[#7a5f56]">{product.description}</p>
+        <p className="mt-2 text-2xl font-semibold text-[#1d3a6e]">{formatRand(product.price)}</p>
+        <p className="mt-4 text-base leading-relaxed text-[#51627d]">{product.description}</p>
 
-        <div className="mt-8 space-y-4 rounded-3xl border border-[#ead9cd] bg-white p-5">
+        <div className="mt-8 space-y-4 rounded-3xl border border-[#e6ddc4] bg-white p-5">
           <label className="block">
-            <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">
-              Child&apos;s name <span className="font-normal text-[#9a7f74]">(optional for now)</span>
+            <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">
+              Child&apos;s name <span className="font-normal text-[#8593a8]">(optional for now)</span>
             </span>
             <input
               value={childName}
               onChange={(e) => setChildName(e.target.value)}
-              className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+              className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
               placeholder="Who is the book for?"
             />
           </label>
           <label className="block">
-            <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Your email *</span>
+            <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Your email *</span>
             <input
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+              className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
               placeholder="you@email.com"
               required
             />
@@ -113,14 +113,14 @@ export function OccasionProductClient({ product }: { product: Product }) {
           <button
             type="button"
             onClick={goToCheckout}
-            className="w-full rounded-full bg-[#c4785a] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a]"
+            className="w-full rounded-full bg-[#1d3a6e] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#14294a]"
           >
             Continue to price & courier
           </button>
 
-          <div className="rounded-2xl border border-dashed border-[#d9b9a8] bg-[#fffaf5] p-4">
-            <p className="text-sm font-medium text-[#5c3d36]">After you pay</p>
-            <p className="mt-1 text-sm text-[#7a5f56]">
+          <div className="rounded-2xl border border-dashed border-[#cfc298] bg-[#fdfcf7] p-4">
+            <p className="text-sm font-medium text-[#1d3a6e]">After you pay</p>
+            <p className="mt-1 text-sm text-[#51627d]">
               Send photos and personal details via WhatsApp so we can finish your book.
             </p>
             <div className="mt-3">

@@ -12,8 +12,8 @@
 
   body {
     font-family: var(--font-sans);
-    background: #fffaf5;
-    color: #3d2c29;
+    background: #fdfcf7;
+    color: #12233d;
     min-height: 100vh;
   }
 
@@ -22,7 +22,7 @@
   }
 
   ::selection {
-    background: #f3e0d4;
-    color: #3d2c29;
+    background: #eef2f9;
+    color: #12233d;
   }
 }

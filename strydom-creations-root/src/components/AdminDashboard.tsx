@@ -117,17 +117,17 @@ export function AdminDashboard() {
     return (
       <form
         onSubmit={login}
-        className="mx-auto max-w-md rounded-3xl border border-[#ead9cd] bg-white p-6 shadow-sm sm:p-8"
+        className="mx-auto max-w-md rounded-3xl border border-[#e6ddc4] bg-white p-6 shadow-sm sm:p-8"
       >
-        <h1 className="font-display text-2xl font-semibold text-[#3d2c29]">Studio orders</h1>
-        <p className="mt-2 text-sm text-[#7a5f56]">Sign in to view and update customer orders.</p>
+        <h1 className="font-display text-2xl font-semibold text-[#12233d]">Studio orders</h1>
+        <p className="mt-2 text-sm text-[#51627d]">Sign in to view and update customer orders.</p>
         <label className="mt-6 block">
-          <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Admin password</span>
+          <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Admin password</span>
           <input
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+            className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
             required
           />
         </label>
@@ -137,7 +137,7 @@ export function AdminDashboard() {
         <button
           type="submit"
           disabled={loading}
-          className="mt-5 w-full rounded-full bg-[#5c3d36] px-5 py-3 text-sm font-semibold text-white"
+          className="mt-5 w-full rounded-full bg-[#1d3a6e] px-5 py-3 text-sm font-semibold text-white"
         >
           {loading ? "Signing in…" : "Sign in"}
         </button>
@@ -158,14 +158,14 @@ export function AdminDashboard() {
       </div>
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="font-display text-3xl font-semibold text-[#3d2c29]">Orders</h1>
-          <p className="mt-1 text-sm text-[#7a5f56]">{orders.length} order(s)</p>
+          <h1 className="font-display text-3xl font-semibold text-[#12233d]">Orders</h1>
+          <p className="mt-1 text-sm text-[#51627d]">{orders.length} order(s)</p>
         </div>
         <div className="flex gap-2">
           <button
             type="button"
             onClick={() => token && loadOrders(token)}
-            className="inline-flex items-center gap-2 rounded-full border border-[#ead9cd] bg-white px-4 py-2 text-sm font-medium text-[#5c3d36]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#e6ddc4] bg-white px-4 py-2 text-sm font-medium text-[#1d3a6e]"
           >
             <RefreshCw className={`h-4 w-4 ${loading ? "animate-spin" : ""}`} />
             Refresh
@@ -173,7 +173,7 @@ export function AdminDashboard() {
           <button
             type="button"
             onClick={logout}
-            className="inline-flex items-center gap-2 rounded-full border border-[#ead9cd] bg-white px-4 py-2 text-sm font-medium text-[#5c3d36]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#e6ddc4] bg-white px-4 py-2 text-sm font-medium text-[#1d3a6e]"
           >
             <LogOut className="h-4 w-4" />
             Sign out
@@ -186,12 +186,12 @@ export function AdminDashboard() {
       )}
 
       {loading && orders.length === 0 ? (
-        <div className="flex items-center justify-center gap-2 py-16 text-[#7a5f56]">
+        <div className="flex items-center justify-center gap-2 py-16 text-[#51627d]">
           <Loader2 className="h-5 w-5 animate-spin" />
           Loading orders…
         </div>
       ) : orders.length === 0 ? (
-        <div className="rounded-3xl border border-dashed border-[#ead9cd] bg-white p-10 text-center text-[#7a5f56]">
+        <div className="rounded-3xl border border-dashed border-[#e6ddc4] bg-white p-10 text-center text-[#51627d]">
           No orders yet.
         </div>
       ) : (
@@ -199,40 +199,40 @@ export function AdminDashboard() {
           {orders.map((order) => (
             <article
               key={order.id}
-              className="rounded-3xl border border-[#ead9cd] bg-white p-5 shadow-sm sm:p-6"
+              className="rounded-3xl border border-[#e6ddc4] bg-white p-5 shadow-sm sm:p-6"
             >
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#a07868]">
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#b07c24]">
                     {order.orderNumber}
                   </p>
-                  <h2 className="mt-1 font-display text-xl font-semibold text-[#3d2c29]">
+                  <h2 className="mt-1 font-display text-xl font-semibold text-[#12233d]">
                     {order.productName}
                   </h2>
-                  <p className="mt-1 text-sm text-[#7a5f56]">
+                  <p className="mt-1 text-sm text-[#51627d]">
                     {new Date(order.createdAt).toLocaleString("en-ZA")} · {formatRandExact(order.totalPrice)}
                   </p>
                 </div>
-                <span className="rounded-full bg-[#f3e0d4] px-3 py-1 text-xs font-semibold text-[#8b5a4a]">
+                <span className="rounded-full bg-[#eef2f9] px-3 py-1 text-xs font-semibold text-[#1d3a6e]">
                   {statusLabel(order.status)}
                 </span>
               </div>
 
               <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
                 <div>
-                  <dt className="text-[#9a7f74]">Customer</dt>
-                  <dd className="text-[#3d2c29]">
+                  <dt className="text-[#8593a8]">Customer</dt>
+                  <dd className="text-[#12233d]">
                     {order.customerName || "—"} · {order.customerEmail}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-[#9a7f74]">Courier</dt>
-                  <dd className="text-[#3d2c29]">{order.courierOption}</dd>
+                  <dt className="text-[#8593a8]">Courier</dt>
+                  <dd className="text-[#12233d]">{order.courierOption}</dd>
                 </div>
                 {order.childName && (
                   <div>
-                    <dt className="text-[#9a7f74]">Child</dt>
-                    <dd className="text-[#3d2c29]">
+                    <dt className="text-[#8593a8]">Child</dt>
+                    <dd className="text-[#12233d]">
                       {order.childName}
                       {order.ageGroup ? ` · ${order.ageGroup}` : ""}
                     </dd>
@@ -240,8 +240,8 @@ export function AdminDashboard() {
                 )}
                 {order.theme && (
                   <div>
-                    <dt className="text-[#9a7f74]">Theme / focus</dt>
-                    <dd className="text-[#3d2c29]">
+                    <dt className="text-[#8593a8]">Theme / focus</dt>
+                    <dd className="text-[#12233d]">
                       {order.theme}
                       {order.problem ? ` · ${order.problem}` : ""}
                     </dd>
@@ -249,32 +249,32 @@ export function AdminDashboard() {
                 )}
                 {order.language && (
                   <div>
-                    <dt className="text-[#9a7f74]">Language</dt>
-                    <dd className="text-[#3d2c29]">{order.language}</dd>
+                    <dt className="text-[#8593a8]">Language</dt>
+                    <dd className="text-[#12233d]">{order.language}</dd>
                   </div>
                 )}
                 {order.companion && (
                   <div>
-                    <dt className="text-[#9a7f74]">Companion</dt>
-                    <dd className="text-[#3d2c29]">{order.companion}</dd>
+                    <dt className="text-[#8593a8]">Companion</dt>
+                    <dd className="text-[#12233d]">{order.companion}</dd>
                   </div>
                 )}
                 {order.paymentReference && (
                   <div>
-                    <dt className="text-[#9a7f74]">Payment ref</dt>
-                    <dd className="text-[#3d2c29]">{order.paymentReference}</dd>
+                    <dt className="text-[#8593a8]">Payment ref</dt>
+                    <dd className="text-[#12233d]">{order.paymentReference}</dd>
                   </div>
                 )}
               </dl>
 
               <label className="mt-5 block max-w-sm">
-                <span className="mb-1.5 block text-xs font-semibold uppercase tracking-[0.1em] text-[#a07868]">
+                <span className="mb-1.5 block text-xs font-semibold uppercase tracking-[0.1em] text-[#b07c24]">
                   Update status
                 </span>
                 <select
                   value={order.status}
                   onChange={(e) => updateStatus(order.orderNumber, e.target.value)}
-                  className="w-full rounded-xl border border-[#ead9cd] bg-white px-3 py-2.5 text-sm outline-none focus:border-[#c4785a]"
+                  className="w-full rounded-xl border border-[#e6ddc4] bg-white px-3 py-2.5 text-sm outline-none focus:border-[#1d3a6e]"
                 >
                   {ORDER_STATUSES.map((s) => (
                     <option key={s} value={s}>

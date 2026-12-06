@@ -84,19 +84,19 @@ export function ThankYouClient() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
-      <div className="rounded-3xl border border-[#ead9cd] bg-white p-6 text-center shadow-[0_12px_40px_rgba(92,61,54,0.06)] sm:p-10">
+      <div className="rounded-3xl border border-[#e6ddc4] bg-white p-6 text-center shadow-[0_12px_40px_rgba(18,35,61,0.06)] sm:p-10">
         <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#e8f8ee] text-[#128C4A]">
           <CheckCircle2 className="h-8 w-8" />
         </div>
-        <h1 className="mt-5 font-display text-3xl font-semibold text-[#3d2c29]">
+        <h1 className="mt-5 font-display text-3xl font-semibold text-[#12233d]">
           Order placed — thank you!
         </h1>
-        <p className="mt-3 text-[#7a5f56]">
+        <p className="mt-3 text-[#51627d]">
           Your order
           {ref ? (
             <>
               {" "}
-              <strong className="text-[#3d2c29]">{ref}</strong>
+              <strong className="text-[#12233d]">{ref}</strong>
             </>
           ) : null}{" "}
           is confirmed and awaiting EFT payment. An invoice with EFT details has been sent to{" "}
@@ -104,9 +104,9 @@ export function ThankYouClient() {
         </p>
 
         {data && (
-          <div className="mt-6 rounded-2xl bg-[#f7efe8] p-4 text-left text-sm text-[#5c3d36]">
+          <div className="mt-6 rounded-2xl bg-[#f5f0e1] p-4 text-left text-sm text-[#1d3a6e]">
             <p className="font-semibold">{data.productName}</p>
-            <p className="mt-1 text-[#7a5f56]">
+            <p className="mt-1 text-[#51627d]">
               Total due (EFT): <strong>{formatRandExact(data.total)}</strong> · {data.courier}
             </p>
           </div>
@@ -124,14 +124,14 @@ export function ThankYouClient() {
         )}
       </div>
 
-      <div className="rounded-3xl border border-[#ead9cd] bg-white p-5 shadow-[0_12px_40px_rgba(92,61,54,0.06)] sm:p-8">
+      <div className="rounded-3xl border border-[#e6ddc4] bg-white p-5 shadow-[0_12px_40px_rgba(18,35,61,0.06)] sm:p-8">
         <div className="flex items-center gap-2">
-          <Landmark className="h-5 w-5 text-[#8b5a4a]" />
-          <h2 className="font-display text-xl font-semibold text-[#3d2c29]">
+          <Landmark className="h-5 w-5 text-[#1d3a6e]" />
+          <h2 className="font-display text-xl font-semibold text-[#12233d]">
             Step 1: Pay by EFT
           </h2>
         </div>
-        <p className="mt-2 text-sm text-[#7a5f56]">
+        <p className="mt-2 text-sm text-[#51627d]">
           Please transfer the total into our Standard Bank business account. Use your order number as
           the payment reference so we can match it quickly.
         </p>
@@ -140,11 +140,11 @@ export function ThankYouClient() {
         </div>
       </div>
 
-      <div className="rounded-3xl border border-dashed border-[#d9b9a8] bg-[#fffaf5] p-5 sm:p-8">
-        <h2 className="font-display text-xl font-semibold text-[#3d2c29]">
+      <div className="rounded-3xl border border-dashed border-[#cfc298] bg-[#fdfcf7] p-5 sm:p-8">
+        <h2 className="font-display text-xl font-semibold text-[#12233d]">
           Step 2: Send proof of payment & photos
         </h2>
-        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-[#7a5f56]">
+        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-[#51627d]">
           <li>Open WhatsApp with the button below (your order details are pre-filled).</li>
           <li>Send us proof of payment plus clear photos of your child for the book.</li>
           <li>
@@ -165,7 +165,7 @@ export function ThankYouClient() {
       <div className="text-center">
         <Link
           href="/shop"
-          className="inline-flex text-sm font-semibold text-[#c4785a] hover:text-[#b0654a]"
+          className="inline-flex text-sm font-semibold text-[#1d3a6e] hover:text-[#14294a]"
         >
           Back to shop
         </Link>

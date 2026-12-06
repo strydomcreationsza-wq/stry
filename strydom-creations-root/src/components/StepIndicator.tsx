@@ -18,9 +18,9 @@ export function StepIndicator({ steps, current }: Props) {
               <span
                 className={cn(
                   "inline-flex h-8 w-8 items-center justify-center rounded-full text-xs font-bold",
-                  done && "bg-[#c4785a] text-white",
-                  active && "bg-[#5c3d36] text-white",
-                  !done && !active && "bg-[#f0e2d8] text-[#9a7f74]",
+                  done && "bg-[#1d3a6e] text-white",
+                  active && "bg-[#1d3a6e] text-white",
+                  !done && !active && "bg-[#eee6d2] text-[#8593a8]",
                 )}
               >
                 {n}
@@ -28,7 +28,7 @@ export function StepIndicator({ steps, current }: Props) {
               <span
                 className={cn(
                   "hidden text-xs font-medium sm:inline",
-                  active ? "text-[#3d2c29]" : "text-[#9a7f74]",
+                  active ? "text-[#12233d]" : "text-[#8593a8]",
                 )}
               >
                 {label}
@@ -40,7 +40,7 @@ export function StepIndicator({ steps, current }: Props) {
           );
         })}
       </ol>
-      <p className="mt-3 text-sm font-medium text-[#5c3d36] sm:hidden">
+      <p className="mt-3 text-sm font-medium text-[#1d3a6e] sm:hidden">
         Step {current}: {steps[current - 1]}
       </p>
     </div>

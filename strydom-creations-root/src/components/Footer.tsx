@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { BUSINESS } from "@/lib/config";
 import { generalEnquiryMessage, buildWhatsAppUrl } from "@/lib/whatsapp";
@@ -6,45 +7,51 @@ export function Footer() {
   const wa = buildWhatsAppUrl(generalEnquiryMessage());
 
   return (
-    <footer className="mt-auto border-t border-[#ead9cd] bg-[#f7efe8]">
+    <footer className="mt-auto border-t border-[#e6ddc4] bg-[#f5f0e1]">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3">
         <div>
-          <p className="font-display text-xl font-semibold text-[#5c3d36]">{BUSINESS.name}</p>
-          <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#7a5f56]">
+          <Image
+            src="/images/logo.png"
+            alt="Strydom Book Creations"
+            width={653}
+            height={374}
+            className="h-12 w-auto"
+          />
+          <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#51627d]">
             {BUSINESS.tagline}. Made with care in {BUSINESS.location}.
           </p>
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">Explore</p>
-          <ul className="mt-3 space-y-2 text-sm text-[#5c3d36]">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">Explore</p>
+          <ul className="mt-3 space-y-2 text-sm text-[#1d3a6e]">
             <li>
-              <Link href="/#products" className="hover:text-[#c4785a]">
+              <Link href="/#products" className="hover:text-[#1d3a6e]">
                 Our products
               </Link>
             </li>
             <li>
-              <Link href="/shop/adventure" className="hover:text-[#c4785a]">
+              <Link href="/shop/adventure" className="hover:text-[#1d3a6e]">
                 Create a storybook
               </Link>
             </li>
             <li>
-              <Link href="/shop/occasions" className="hover:text-[#c4785a]">
+              <Link href="/shop/occasions" className="hover:text-[#1d3a6e]">
                 Occasion books
               </Link>
             </li>
             <li>
-              <Link href="/about" className="hover:text-[#c4785a]">
+              <Link href="/about" className="hover:text-[#1d3a6e]">
                 Our story
               </Link>
             </li>
             <li>
-              <Link href="/faq" className="hover:text-[#c4785a]">
+              <Link href="/faq" className="hover:text-[#1d3a6e]">
                 FAQ
               </Link>
             </li>
             <li>
-              <Link href="/contact" className="hover:text-[#c4785a]">
+              <Link href="/contact" className="hover:text-[#1d3a6e]">
                 Contact
               </Link>
             </li>
@@ -52,27 +59,27 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">Say hello</p>
-          <ul className="mt-3 space-y-2 text-sm text-[#5c3d36]">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">Say hello</p>
+          <ul className="mt-3 space-y-2 text-sm text-[#1d3a6e]">
             <li>
-              <a href={`mailto:${BUSINESS.email}`} className="hover:text-[#c4785a]">
+              <a href={`mailto:${BUSINESS.email}`} className="hover:text-[#1d3a6e]">
                 {BUSINESS.email}
               </a>
             </li>
             <li>
-              <a href={wa} target="_blank" rel="noreferrer" className="hover:text-[#c4785a]">
+              <a href={wa} target="_blank" rel="noreferrer" className="hover:text-[#1d3a6e]">
                 WhatsApp {BUSINESS.phoneDisplay}
               </a>
             </li>
-            <li className="text-[#7a5f56]">{BUSINESS.location}</li>
+            <li className="text-[#51627d]">{BUSINESS.location}</li>
           </ul>
         </div>
       </div>
-      <div className="border-t border-[#ead9cd] px-4 py-6 text-center">
-        <p className="font-display text-base font-semibold text-[#5c3d36]">
+      <div className="border-t border-[#e6ddc4] px-4 py-6 text-center">
+        <p className="font-display text-base font-semibold text-[#1d3a6e]">
           Thank you for your support 🤍
         </p>
-        <p className="mt-2 text-xs text-[#9a7f74]">
+        <p className="mt-2 text-xs text-[#8593a8]">
           © {new Date().getFullYear()} {BUSINESS.name}. Handmade with love in South Africa.
         </p>
       </div>

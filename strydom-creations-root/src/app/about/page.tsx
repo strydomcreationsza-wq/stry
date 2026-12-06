@@ -13,11 +13,11 @@ export default function AboutPage() {
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
       <div className="grid items-center gap-10 lg:grid-cols-2">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">Our story</p>
-          <h1 className="mt-2 font-display text-4xl font-semibold text-[#3d2c29]">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">Our story</p>
+          <h1 className="mt-2 font-display text-4xl font-semibold text-[#12233d]">
             A small studio for big little milestones
           </h1>
-          <div className="mt-5 space-y-4 text-base leading-relaxed text-[#7a5f56]">
+          <div className="mt-5 space-y-4 text-base leading-relaxed text-[#51627d]">
             <p>
               {BUSINESS.name}{" "}began with a simple wish: books that feel like they belong on your child&apos;s
               shelf — not mass-produced, not generic, but gently crafted around the skills you&apos;re
@@ -38,12 +38,12 @@ export default function AboutPage() {
           </div>
           <Link
             href="/shop/adventure"
-            className="mt-8 inline-flex rounded-full bg-[#c4785a] px-6 py-3 text-sm font-semibold text-white"
+            className="mt-8 inline-flex rounded-full bg-[#1d3a6e] px-6 py-3 text-sm font-semibold text-white"
           >
             Create a book
           </Link>
         </div>
-        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#f7ebe3] shadow-[0_20px_50px_rgba(92,61,54,0.12)]">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-[#f4efdd] shadow-[0_20px_50px_rgba(18,35,61,0.12)]">
           <Image
             src="/images/about-workspace.jpg"
             alt="Handmade book workspace with personalised children's books"
@@ -69,9 +69,9 @@ export default function AboutPage() {
             text: `Based in ${BUSINESS.location}. We ship across South Africa and keep you in the loop.`,
           },
         ].map((item) => (
-          <div key={item.title} className="rounded-3xl border border-[#ead9cd] bg-white p-6">
-            <h2 className="font-display text-xl font-semibold text-[#3d2c29]">{item.title}</h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#7a5f56]">{item.text}</p>
+          <div key={item.title} className="rounded-3xl border border-[#e6ddc4] bg-white p-6">
+            <h2 className="font-display text-xl font-semibold text-[#12233d]">{item.title}</h2>
+            <p className="mt-2 text-sm leading-relaxed text-[#51627d]">{item.text}</p>
           </div>
         ))}
       </div>

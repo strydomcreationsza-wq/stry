@@ -62,13 +62,13 @@ export default function FaqPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
       <div className="max-w-2xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">Help</p>
-        <h1 className="mt-2 font-display text-4xl font-semibold text-[#3d2c29]">
+        <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">Help</p>
+        <h1 className="mt-2 font-display text-4xl font-semibold text-[#12233d]">
           Frequently asked questions
         </h1>
-        <p className="mt-3 text-[#7a5f56]">
+        <p className="mt-3 text-[#51627d]">
           Can&apos;t find your answer? WhatsApp us on{" "}
-          <span className="font-medium text-[#5c3d36]">{BUSINESS.phoneDisplay}</span> — a real
+          <span className="font-medium text-[#1d3a6e]">{BUSINESS.phoneDisplay}</span> — a real
           person will reply.
         </p>
       </div>
@@ -77,36 +77,36 @@ export default function FaqPage() {
         {faqs.map((item, i) => (
           <details
             key={i}
-            className="group rounded-2xl border border-[#ead9cd] bg-white p-5 open:shadow-sm"
+            className="group rounded-2xl border border-[#e6ddc4] bg-white p-5 open:shadow-sm"
           >
-            <summary className="flex cursor-pointer items-center justify-between gap-3 text-left font-semibold text-[#3d2c29]">
+            <summary className="flex cursor-pointer items-center justify-between gap-3 text-left font-semibold text-[#12233d]">
               <span>{item.q}</span>
-              <span className="ml-auto text-[#c4785a] transition group-open:rotate-45">＋</span>
+              <span className="ml-auto text-[#1d3a6e] transition group-open:rotate-45">＋</span>
             </summary>
-            <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-[#7a5f56]">
+            <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-[#51627d]">
               {item.a}
             </p>
           </details>
         ))}
       </div>
 
-      <div className="mt-12 rounded-3xl bg-[#f7efe8] p-6 text-center">
-        <p className="font-display text-xl font-semibold text-[#3d2c29]">
+      <div className="mt-12 rounded-3xl bg-[#f5f0e1] p-6 text-center">
+        <p className="font-display text-xl font-semibold text-[#12233d]">
           Still have questions?
         </p>
-        <p className="mt-2 text-sm text-[#7a5f56]">
+        <p className="mt-2 text-sm text-[#51627d]">
           We&apos;re happy to help you choose the right book, focus and language.
         </p>
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           <Link
             href="/contact"
-            className="rounded-full bg-[#c4785a] px-5 py-3 text-sm font-semibold text-white"
+            className="rounded-full bg-[#1d3a6e] px-5 py-3 text-sm font-semibold text-white"
           >
             Send us a message
           </Link>
           <Link
             href="/shop"
-            className="rounded-full border border-[#e0c9bb] bg-white px-5 py-3 text-sm font-semibold text-[#5c3d36]"
+            className="rounded-full border border-[#d9ceac] bg-white px-5 py-3 text-sm font-semibold text-[#1d3a6e]"
           >
             Browse books from {formatRand(PRICES.occasionBook)}
           </Link>

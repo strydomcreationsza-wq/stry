@@ -139,14 +139,14 @@ export function CheckoutForm() {
 
   if (!payload) {
     return (
-      <div className="rounded-3xl border border-[#ead9cd] bg-white p-8 text-center">
-        <h1 className="font-display text-2xl font-semibold text-[#3d2c29]">Your cart is empty</h1>
-        <p className="mt-2 text-sm text-[#7a5f56]">
+      <div className="rounded-3xl border border-[#e6ddc4] bg-white p-8 text-center">
+        <h1 className="font-display text-2xl font-semibold text-[#12233d]">Your cart is empty</h1>
+        <p className="mt-2 text-sm text-[#51627d]">
           Choose a book first, then you&apos;ll land here to pick courier and see EFT details.
         </p>
         <a
           href="/shop"
-          className="mt-6 inline-flex rounded-full bg-[#c4785a] px-5 py-3 text-sm font-semibold text-white"
+          className="mt-6 inline-flex rounded-full bg-[#1d3a6e] px-5 py-3 text-sm font-semibold text-white"
         >
           Browse books
         </a>
@@ -157,56 +157,56 @@ export function CheckoutForm() {
   return (
     <form onSubmit={handleSubmit} className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
       <div className="space-y-6">
-        <section className="rounded-3xl border border-[#ead9cd] bg-white p-5 sm:p-6">
-          <h2 className="font-display text-xl font-semibold text-[#3d2c29]">Your details</h2>
+        <section className="rounded-3xl border border-[#e6ddc4] bg-white p-5 sm:p-6">
+          <h2 className="font-display text-xl font-semibold text-[#12233d]">Your details</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
             <label className="block sm:col-span-2">
-              <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Full name</span>
+              <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Full name</span>
               <input
                 value={customerName}
                 onChange={(e) => setCustomerName(e.target.value)}
-                className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+                className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
                 required
               />
             </label>
             <label className="block sm:col-span-2">
-              <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Email</span>
+              <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Email</span>
               <input
                 type="email"
                 value={customerEmail}
                 onChange={(e) => setCustomerEmail(e.target.value)}
-                className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+                className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
                 required
               />
             </label>
             <label className="block sm:col-span-2">
-              <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">
-                Phone <span className="font-normal text-[#9a7f74]">(optional)</span>
+              <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">
+                Phone <span className="font-normal text-[#8593a8]">(optional)</span>
               </span>
               <input
                 value={customerPhone}
                 onChange={(e) => setCustomerPhone(e.target.value)}
-                className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+                className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
               />
             </label>
             <label className="block sm:col-span-2">
-              <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">
-                Notes for us <span className="font-normal text-[#9a7f74]">(optional)</span>
+              <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">
+                Notes for us <span className="font-normal text-[#8593a8]">(optional)</span>
               </span>
               <textarea
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 rows={3}
-                className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+                className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
                 placeholder="Anything we should know?"
               />
             </label>
           </div>
         </section>
 
-        <section className="rounded-3xl border border-[#ead9cd] bg-white p-5 sm:p-6">
-          <h2 className="font-display text-xl font-semibold text-[#3d2c29]">Courier</h2>
-          <p className="mt-1 text-sm text-[#7a5f56]">
+        <section className="rounded-3xl border border-[#e6ddc4] bg-white p-5 sm:p-6">
+          <h2 className="font-display text-xl font-semibold text-[#12233d]">Courier</h2>
+          <p className="mt-1 text-sm text-[#51627d]">
             Choose how you&apos;d like to receive the finished book.
           </p>
           <div className="mt-4">
@@ -214,14 +214,14 @@ export function CheckoutForm() {
           </div>
         </section>
 
-        <section className="rounded-3xl border border-[#ead9cd] bg-white p-5 sm:p-6">
+        <section className="rounded-3xl border border-[#e6ddc4] bg-white p-5 sm:p-6">
           <div className="flex items-center gap-2">
-            <Landmark className="h-4 w-4 text-[#8b5a4a]" />
-            <h2 className="font-display text-xl font-semibold text-[#3d2c29]">
+            <Landmark className="h-4 w-4 text-[#1d3a6e]" />
+            <h2 className="font-display text-xl font-semibold text-[#12233d]">
               Payment method — EFT (Bank transfer)
             </h2>
           </div>
-          <p className="mt-1 text-sm text-[#7a5f56]">
+          <p className="mt-1 text-sm text-[#51627d]">
             We accept payment via EFT into our Standard Bank business account. When you place your
             order you&apos;ll receive an order number to use as your payment reference. As soon as the
             payment reflects, we start your book.
@@ -231,12 +231,12 @@ export function CheckoutForm() {
             <BankDetails />
           </div>
 
-          <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-2xl bg-[#fffaf5] p-3 text-sm text-[#5c3d36]">
+          <label className="mt-4 flex cursor-pointer items-start gap-3 rounded-2xl bg-[#fdfcf7] p-3 text-sm text-[#1d3a6e]">
             <input
               type="checkbox"
               checked={agreed}
               onChange={(e) => setAgreed(e.target.checked)}
-              className="mt-0.5 h-4 w-4 rounded border-[#d9b9a8] text-[#c4785a] focus:ring-[#c4785a]"
+              className="mt-0.5 h-4 w-4 rounded border-[#cfc298] text-[#1d3a6e] focus:ring-[#1d3a6e]"
             />
             <span>
               I&apos;ll pay the total by EFT within 24–48 hours using my order number as the reference.
@@ -246,31 +246,31 @@ export function CheckoutForm() {
         </section>
       </div>
 
-      <aside className="h-fit rounded-3xl border border-[#ead9cd] bg-[#fffaf5] p-5 sm:p-6 lg:sticky lg:top-24">
-        <h2 className="font-display text-xl font-semibold text-[#3d2c29]">Order summary</h2>
-        <div className="mt-4 space-y-2 border-b border-[#ead9cd] pb-4 text-sm">
+      <aside className="h-fit rounded-3xl border border-[#e6ddc4] bg-[#fdfcf7] p-5 sm:p-6 lg:sticky lg:top-24">
+        <h2 className="font-display text-xl font-semibold text-[#12233d]">Order summary</h2>
+        <div className="mt-4 space-y-2 border-b border-[#e6ddc4] pb-4 text-sm">
           <div className="flex justify-between gap-3">
-            <span className="text-[#5c3d36]">{payload.productName}</span>
+            <span className="text-[#1d3a6e]">{payload.productName}</span>
             <span className="font-medium">{formatRand(payload.bookPrice)}</span>
           </div>
-          {payload.childName && <p className="text-[#7a5f56]">For {payload.childName}</p>}
-          {payload.ageGroup && <p className="text-[#7a5f56]">{payload.ageGroup}</p>}
-          {payload.theme && <p className="text-[#7a5f56]">Theme: {payload.theme}</p>}
-          {payload.problem && <p className="text-[#7a5f56]">Focus: {payload.problem}</p>}
-          {payload.language && <p className="text-[#7a5f56]">Language: {payload.language}</p>}
-          {payload.companion && <p className="text-[#7a5f56]">Companion: {payload.companion}</p>}
-          {payload.occasion && <p className="text-[#7a5f56]">Occasion: {payload.occasion}</p>}
+          {payload.childName && <p className="text-[#51627d]">For {payload.childName}</p>}
+          {payload.ageGroup && <p className="text-[#51627d]">{payload.ageGroup}</p>}
+          {payload.theme && <p className="text-[#51627d]">Theme: {payload.theme}</p>}
+          {payload.problem && <p className="text-[#51627d]">Focus: {payload.problem}</p>}
+          {payload.language && <p className="text-[#51627d]">Language: {payload.language}</p>}
+          {payload.companion && <p className="text-[#51627d]">Companion: {payload.companion}</p>}
+          {payload.occasion && <p className="text-[#51627d]">Occasion: {payload.occasion}</p>}
         </div>
         <div className="mt-4 space-y-2 text-sm">
           <div className="flex justify-between">
-            <span className="text-[#7a5f56]">Book</span>
+            <span className="text-[#51627d]">Book</span>
             <span>{formatRandExact(totals.book)}</span>
           </div>
           <div className="flex justify-between">
-            <span className="text-[#7a5f56]">{courier.name}</span>
+            <span className="text-[#51627d]">{courier.name}</span>
             <span>{formatRandExact(totals.courier)}</span>
           </div>
-          <div className="flex justify-between border-t border-[#ead9cd] pt-3 text-base font-semibold text-[#3d2c29]">
+          <div className="flex justify-between border-t border-[#e6ddc4] pt-3 text-base font-semibold text-[#12233d]">
             <span>Total (EFT)</span>
             <span>{formatRandExact(totals.total)}</span>
           </div>
@@ -283,7 +283,7 @@ export function CheckoutForm() {
         <button
           type="submit"
           disabled={loading}
-          className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-[#c4785a] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a] disabled:opacity-70"
+          className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-[#1d3a6e] px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#14294a] disabled:opacity-70"
         >
           {loading ? (
             <>
@@ -294,7 +294,7 @@ export function CheckoutForm() {
             <>Place order · {formatRand(totals.total)}</>
           )}
         </button>
-        <p className="mt-3 text-center text-xs text-[#9a7f74]">
+        <p className="mt-3 text-center text-xs text-[#8593a8]">
           You&apos;ll receive an EFT invoice by email and an order number to use as the reference.
         </p>
       </aside>

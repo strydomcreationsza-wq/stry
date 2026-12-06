@@ -269,10 +269,10 @@ export function buildOrderInvoice(order: Order): {
     .join("\n");
 
   const html = `
-    <div style="font-family: Georgia, serif; color: #3d2c29; max-width: 560px; margin: 0 auto; padding: 24px; background: #fffaf5; border: 1px solid #ead9cd; border-radius: 12px;">
-      <h1 style="color: #8b5a4a; font-size: 22px; margin: 0 0 8px;">Thank you for your order</h1>
-      <p style="color: #7a5f56; margin: 0 0 16px;">Your order <strong style="color:#3d2c29;">${order.orderNumber}</strong> is confirmed and awaiting EFT payment.</p>
-      <pre style="font-family: Georgia, serif; white-space: pre-wrap; word-break: break-word; color: #3d2c29; font-size: 14px; line-height: 1.65; margin: 0;">${lines
+    <div style="font-family: Georgia, serif; color: #12233d; max-width: 560px; margin: 0 auto; padding: 24px; background: #fdfcf7; border: 1px solid #e6ddc4; border-radius: 12px;">
+      <h1 style="color: #1d3a6e; font-size: 22px; margin: 0 0 8px;">Thank you for your order</h1>
+      <p style="color: #51627d; margin: 0 0 16px;">Your order <strong style="color:#12233d;">${order.orderNumber}</strong> is confirmed and awaiting EFT payment.</p>
+      <pre style="font-family: Georgia, serif; white-space: pre-wrap; word-break: break-word; color: #12233d; font-size: 14px; line-height: 1.65; margin: 0;">${lines
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")}</pre>

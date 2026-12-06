@@ -84,11 +84,11 @@ export function WhatsAppButton({
           {label}
         </a>
         {showFallback && (
-          <div className="flex flex-wrap items-center gap-3 text-xs text-[#7a5f56]">
+          <div className="flex flex-wrap items-center gap-3 text-xs text-[#51627d]">
             <button
               type="button"
               onClick={() => copy(BUSINESS.phoneDisplay, setCopied)}
-              className="inline-flex items-center gap-1.5 hover:text-[#5c3d36]"
+              className="inline-flex items-center gap-1.5 hover:text-[#1d3a6e]"
             >
               {copied ? (
                 <>
@@ -117,7 +117,7 @@ export function WhatsAppButton({
             className="w-full max-w-md overflow-hidden rounded-3xl bg-white shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-start justify-between gap-3 border-b border-[#f0e2d8] bg-[#25D366] px-5 py-4 text-white">
+            <div className="flex items-start justify-between gap-3 border-b border-[#eee6d2] bg-[#25D366] px-5 py-4 text-white">
               <div>
                 <p className="font-display text-lg font-semibold">Message us on WhatsApp</p>
                 <p className="text-xs opacity-90">{BUSINESS.phoneDisplay}</p>
@@ -133,7 +133,7 @@ export function WhatsAppButton({
             </div>
 
             <div className="space-y-4 p-5">
-              <p className="text-sm text-[#5c3d36]">
+              <p className="text-sm text-[#1d3a6e]">
                 Choose the easiest way to reach us — all three work:
               </p>
 
@@ -150,7 +150,7 @@ export function WhatsAppButton({
               <button
                 type="button"
                 onClick={() => copy(message, setCopiedMsg)}
-                className="flex w-full items-center justify-center gap-2 rounded-full border border-[#ead9cd] bg-white px-5 py-3 text-sm font-semibold text-[#5c3d36] hover:bg-[#fff5ef]"
+                className="flex w-full items-center justify-center gap-2 rounded-full border border-[#e6ddc4] bg-white px-5 py-3 text-sm font-semibold text-[#1d3a6e] hover:bg-[#f6f2e2]"
               >
                 {copiedMsg ? (
                   <>
@@ -168,7 +168,7 @@ export function WhatsAppButton({
               <button
                 type="button"
                 onClick={() => copy(BUSINESS.phoneDisplay, setCopied)}
-                className="flex w-full items-center justify-center gap-2 rounded-full border border-[#ead9cd] bg-white px-5 py-3 text-sm font-semibold text-[#5c3d36] hover:bg-[#fff5ef]"
+                className="flex w-full items-center justify-center gap-2 rounded-full border border-[#e6ddc4] bg-white px-5 py-3 text-sm font-semibold text-[#1d3a6e] hover:bg-[#f6f2e2]"
               >
                 {copied ? (
                   <>
@@ -183,14 +183,14 @@ export function WhatsAppButton({
                 )}
               </button>
 
-              <div className="rounded-2xl bg-[#fffaf5] p-3 text-xs text-[#7a5f56]">
-                <p className="font-medium text-[#5c3d36]">Message preview:</p>
+              <div className="rounded-2xl bg-[#fdfcf7] p-3 text-xs text-[#51627d]">
+                <p className="font-medium text-[#1d3a6e]">Message preview:</p>
                 <pre className="mt-2 max-h-40 overflow-auto whitespace-pre-wrap break-words font-sans text-[11px] leading-relaxed">
 {message}
                 </pre>
               </div>
 
-              <p className="text-center text-xs text-[#9a7f74]">
+              <p className="text-center text-xs text-[#8593a8]">
                 Tip: on your phone, WhatsApp opens automatically — this popup only appears on
                 desktop.
               </p>

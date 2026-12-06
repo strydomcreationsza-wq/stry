@@ -40,34 +40,34 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4 rounded-3xl border border-[#ead9cd] bg-white p-5 sm:p-6">
+    <form onSubmit={onSubmit} className="space-y-4 rounded-3xl border border-[#e6ddc4] bg-white p-5 sm:p-6">
       <label className="block">
-        <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Name</span>
+        <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Name</span>
         <input
           value={name}
           onChange={(e) => setName(e.target.value)}
           required
-          className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+          className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
         />
       </label>
       <label className="block">
-        <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Email</span>
+        <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Email</span>
         <input
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
-          className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+          className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
         />
       </label>
       <label className="block">
-        <span className="mb-1.5 block text-sm font-medium text-[#5c3d36]">Message</span>
+        <span className="mb-1.5 block text-sm font-medium text-[#1d3a6e]">Message</span>
         <textarea
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           required
           rows={5}
-          className="w-full rounded-xl border border-[#ead9cd] px-3 py-3 outline-none focus:border-[#c4785a]"
+          className="w-full rounded-xl border border-[#e6ddc4] px-3 py-3 outline-none focus:border-[#1d3a6e]"
           placeholder="Tell us about your child or the book you have in mind…"
         />
       </label>
@@ -90,7 +90,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={loading}
-        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c4785a] px-6 py-3 text-sm font-semibold text-white hover:bg-[#b0654a] disabled:opacity-70"
+        className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1d3a6e] px-6 py-3 text-sm font-semibold text-white hover:bg-[#14294a] disabled:opacity-70"
       >
         {loading ? (
           <>

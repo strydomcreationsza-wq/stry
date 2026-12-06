@@ -21,18 +21,18 @@ export function BankDetails({ reference }: { reference?: string }) {
   ];
 
   return (
-    <div className="rounded-2xl border border-[#ead9cd] bg-white">
-      <div className="flex items-center gap-2 border-b border-[#f0e2d8] px-4 py-3 sm:px-5">
-        <Landmark className="h-4 w-4 text-[#8b5a4a]" />
-        <p className="font-semibold text-[#3d2c29]">Standard Bank — EFT details</p>
+    <div className="rounded-2xl border border-[#e6ddc4] bg-white">
+      <div className="flex items-center gap-2 border-b border-[#eee6d2] px-4 py-3 sm:px-5">
+        <Landmark className="h-4 w-4 text-[#1d3a6e]" />
+        <p className="font-semibold text-[#12233d]">Standard Bank — EFT details</p>
       </div>
-      <dl className="divide-y divide-[#f5e8de]">
+      <dl className="divide-y divide-[#f1ebd8]">
         {rows.map((row) => (
           <BankRow key={row.label} row={row} />
         ))}
       </dl>
       {reference && (
-        <p className="border-t border-[#f0e2d8] bg-[#fffaf5] px-4 py-3 text-xs text-[#7a5f56] sm:px-5">
+        <p className="border-t border-[#eee6d2] bg-[#fdfcf7] px-4 py-3 text-xs text-[#51627d] sm:px-5">
           Please use your order number as the payment reference so we can match your payment quickly.
         </p>
       )}
@@ -56,9 +56,9 @@ function BankRow({ row }: { row: Row }) {
   return (
     <div className="flex items-center justify-between gap-3 px-4 py-3 sm:px-5">
       <div className="min-w-0">
-        <dt className="text-xs uppercase tracking-[0.1em] text-[#a07868]">{row.label}</dt>
+        <dt className="text-xs uppercase tracking-[0.1em] text-[#b07c24]">{row.label}</dt>
         <dd
-          className={`mt-0.5 truncate text-sm text-[#3d2c29] ${row.mono ? "font-mono tracking-wide" : ""}`}
+          className={`mt-0.5 truncate text-sm text-[#12233d] ${row.mono ? "font-mono tracking-wide" : ""}`}
         >
           {row.value}
         </dd>
@@ -66,7 +66,7 @@ function BankRow({ row }: { row: Row }) {
       <button
         type="button"
         onClick={copy}
-        className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[#ead9cd] px-3 py-1.5 text-xs font-medium text-[#5c3d36] transition hover:bg-[#fff5ef]"
+        className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[#e6ddc4] px-3 py-1.5 text-xs font-medium text-[#1d3a6e] transition hover:bg-[#f6f2e2]"
       >
         {copied ? (
           <>

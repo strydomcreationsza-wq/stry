@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const mockupClass =
-  "group relative block aspect-[4/3] overflow-hidden rounded-3xl border border-[#ead9cd] bg-[#f7ebe3] shadow-[0_10px_30px_rgba(92,61,54,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(92,61,54,0.1)]";
+  "group relative block aspect-[4/3] overflow-hidden rounded-3xl border border-[#e6ddc4] bg-[#f4efdd] shadow-[0_10px_30px_rgba(18,35,61,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_16px_40px_rgba(18,35,61,0.1)]";
 
 export default async function CatalogueProductPage({ params }: Props) {
   const { id } = await params;
@@ -35,19 +35,19 @@ export default async function CatalogueProductPage({ params }: Props) {
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
       <Link
         href="/#products"
-        className="text-sm font-medium text-[#a07868] hover:text-[#c4785a]"
+        className="text-sm font-medium text-[#b07c24] hover:text-[#1d3a6e]"
       >
         ← All our products
       </Link>
-      <p className="mt-4 text-xs font-semibold uppercase tracking-[0.14em] text-[#a07868]">
+      <p className="mt-4 text-xs font-semibold uppercase tracking-[0.14em] text-[#b07c24]">
         {page.categoryName}
       </p>
-      <h1 className="mt-2 font-display text-3xl font-semibold text-[#3d2c29] sm:text-4xl">
+      <h1 className="mt-2 font-display text-3xl font-semibold text-[#12233d] sm:text-4xl">
         {page.name}
       </h1>
-      <p className="mt-3 max-w-2xl text-[#7a5f56]">{page.blurb}</p>
+      <p className="mt-3 max-w-2xl text-[#51627d]">{page.blurb}</p>
       {page.priceNote && (
-        <p className="mt-4 inline-flex rounded-full bg-[#f7efe8] px-4 py-1.5 text-sm font-semibold text-[#8b5a4a]">
+        <p className="mt-4 inline-flex rounded-full bg-[#f5f0e1] px-4 py-1.5 text-sm font-semibold text-[#1d3a6e]">
           {page.priceNote}
         </p>
       )}
@@ -89,7 +89,7 @@ export default async function CatalogueProductPage({ params }: Props) {
           {[0, 1, 2].map((i) => (
             <div
               key={i}
-              className="flex aspect-[4/3] flex-col items-center justify-center gap-3 rounded-3xl border-2 border-dashed border-[#e0c9bb] bg-[#fffaf5] text-[#a07868]"
+              className="flex aspect-[4/3] flex-col items-center justify-center gap-3 rounded-3xl border-2 border-dashed border-[#d9ceac] bg-[#fdfcf7] text-[#b07c24]"
             >
               <ImageIcon className="h-8 w-8" strokeWidth={1.5} />
               <p className="text-sm font-medium">Photos coming soon</p>
@@ -98,22 +98,22 @@ export default async function CatalogueProductPage({ params }: Props) {
         </div>
       )}
 
-      <div className="mt-10 rounded-3xl border border-[#ead9cd] bg-white p-6 shadow-[0_10px_30px_rgba(92,61,54,0.05)] sm:p-8">
+      <div className="mt-10 rounded-3xl border border-[#e6ddc4] bg-white p-6 shadow-[0_10px_30px_rgba(18,35,61,0.05)] sm:p-8">
         <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
           {page.kind === "checkout" ? (
             <>
               <div>
-                <h2 className="font-display text-xl font-semibold text-[#3d2c29]">
+                <h2 className="font-display text-xl font-semibold text-[#12233d]">
                   Ready to order?
                 </h2>
-                <p className="mt-1 max-w-md text-sm leading-relaxed text-[#7a5f56]">
+                <p className="mt-1 max-w-md text-sm leading-relaxed text-[#51627d]">
                   Order online in a few minutes — pay by EFT and we&apos;ll email your invoice
                   and next steps.
                 </p>
               </div>
               <Link
                 href={page.ctaHref!}
-                className="shrink-0 rounded-full bg-[#c4785a] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a]"
+                className="shrink-0 rounded-full bg-[#1d3a6e] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#14294a]"
               >
                 {page.ctaLabel ?? "Start your order"}
               </Link>
@@ -121,10 +121,10 @@ export default async function CatalogueProductPage({ params }: Props) {
           ) : (
             <>
               <div>
-                <h2 className="font-display text-xl font-semibold text-[#3d2c29]">
+                <h2 className="font-display text-xl font-semibold text-[#12233d]">
                   Order or ask a question
                 </h2>
-                <p className="mt-1 max-w-md text-sm leading-relaxed text-[#7a5f56]">
+                <p className="mt-1 max-w-md text-sm leading-relaxed text-[#51627d]">
                   Send us a WhatsApp and we&apos;ll reply with prices, options and how to order.
                 </p>
               </div>
@@ -133,7 +133,7 @@ export default async function CatalogueProductPage({ params }: Props) {
                 {page.catalogueHref && (
                   <Link
                     href={page.catalogueHref}
-                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#c4785a] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#b0654a]"
+                    className="inline-flex items-center justify-center gap-2 rounded-full bg-[#1d3a6e] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#14294a]"
                   >
                     {page.catalogueLabel ?? "View full catalogue"}
                   </Link>
@@ -143,7 +143,7 @@ export default async function CatalogueProductPage({ params }: Props) {
                     href={page.pdfHref}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border border-[#e0c9bb] bg-white px-6 py-3 text-sm font-semibold text-[#5c3d36] transition hover:bg-[#fff5ef]"
+                    className="inline-flex items-center justify-center gap-2 rounded-full border border-[#d9ceac] bg-white px-6 py-3 text-sm font-semibold text-[#1d3a6e] transition hover:bg-[#f6f2e2]"
                   >
                     <FileDown className="h-4 w-4" />
                     {page.pdfLabel ?? "Download catalogue (PDF)"}
@@ -155,7 +155,7 @@ export default async function CatalogueProductPage({ params }: Props) {
         </div>
       </div>
 
-      <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-relaxed text-[#9a7f74]">
+      <p className="mx-auto mt-8 max-w-xl text-center text-xs leading-relaxed text-[#8593a8]">
         All books are made to order. Prices are starting prices and may vary according to design,
         page count and customisation.
       </p>
